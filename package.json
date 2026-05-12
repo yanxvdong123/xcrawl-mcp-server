@@ -1,0 +1,19 @@
+{
+  "name": "@xcrawl/mcp-server-scraper",
+  "version": "1.0.0",
+  "description": "MCP server for XCrawl Web Scraping Proxy — let Claude (and other MCP clients) scrape web pages",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.1.0",
+    "axios": "^1.7.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^20.0.0"
+  }
+}
